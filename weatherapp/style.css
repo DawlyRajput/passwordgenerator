@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;;
+    background-color: aqua;
+    
+    flex-direction: column;
+}
+.main{
+    width:50%;
+    height:60%;
+    display:flex;
+    justify-content: center;
+    align-items: center;;
+    flex-direction: column;
+    background-color: green;
+    
+}
+ .firstDiv, secondDiv{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap:10px;
+ }
+ #weatherInfo{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    gap:20px;
+}
+#cityName,#searchBtn , .firstDiv >button{
+ padding : 10px 20px 10px;
+ font-size:2em;
+ border: none;
+ 
+}
+#searchBtn{
+    cursor: pointer;
+}
+.firstDiv >button{
+    width:101%;
+    cursor: pointer;
+}
+/* #searchBtn{
+    padding : 10px 20px 10px;
+ font-size:1em;
+ border: none;
+} */
+.firstDiv >p{
+    text-align: center;
+font-size:1.7em;
+}
+/* .weatherInfo{
+
+} */
+ #temp{
+ font-size: 4em;
+ }
+  #city{
+ font-size: 2em;
+ }
+ .otherInfo{
+    width: 100%;
+     display:flex;
+    justify-content: space-between;
+    align-items: center;;
+    background-color: yellowgreen;
+    /* margin:100px */
+ }
+ .wind{
+      
+    margin-left:60px;
+     margin-right:60px;
+      font-size:1.5em;
+   
+ }
